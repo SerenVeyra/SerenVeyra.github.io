@@ -27,10 +27,9 @@ author:
   name             : "SerenVeyra"
   pronouns         : # example: "she/her"  
   bio              : "莫道桑榆晚，为霞尚满天"
-  location         : ""
-  employer         : ""
   uri              : # URL
   email            : "" 
+  profile_align    : center
 
   # Academic websites
   academia         : # URL
@@ -221,16 +220,13 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
+  文章:
     output: true
     permalink: /:collection/:path/
-  publications:
+  创作:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
+  工具:
     output: true
     permalink: /:collection/:path/
 
@@ -258,7 +254,7 @@ defaults:
   # _teaching
   - scope:
       path: ""
-      type: teaching
+      type: 文章
     values:
       layout: single
       author_profile: true
@@ -267,7 +263,7 @@ defaults:
   # _publications
   - scope:
       path: ""
-      type: publications
+      type: 创作
     values:
       layout: single
       author_profile: true
@@ -276,7 +272,7 @@ defaults:
   # _portfolio
   - scope:
       path: ""
-      type: portfolio
+      type: 工具
     values:
       layout: single
       author_profile: true
